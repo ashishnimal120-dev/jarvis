@@ -1,0 +1,460 @@
+2026-03-26 20:45:47,000 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\lalit\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-03-26 20:45:47,002 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\lalit\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\comtypes\gen'
+2026-03-26 20:45:47,770 - jarvis_ai - INFO - TTS engine initialized
+2026-03-26 20:45:47,771 - jarvis_ai - INFO - Speech recognition initialized
+2026-03-26 20:45:58,783 - jarvis_ai - INFO - User: hello jarvis
+2026-03-26 20:46:00,202 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-03-26 20:46:00,204 - jarvis_ai - ERROR - Speech error: run loop already started
+2026-03-26 20:46:11,232 - jarvis_ai - INFO - User: how are you jarvis
+2026-03-26 20:46:11,744 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-03-26 20:46:11,747 - jarvis_ai - ERROR - Speech error: run loop already started
+2026-03-26 20:46:22,579 - jarvis_ai - INFO - User: gaurav delhi
+2026-03-26 20:46:39,255 - jarvis_ai - INFO - User: date time
+2026-03-26 20:46:54,043 - jarvis_ai - INFO - User: hello jarvis
+2026-03-26 20:46:54,269 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-03-26 20:46:54,271 - jarvis_ai - ERROR - Speech error: run loop already started
+2026-03-26 20:47:13,521 - jarvis_ai - INFO - User: 1234 how is the number
+2026-03-26 20:47:21,429 - jarvis_ai - INFO - User: kanyadan
+2026-03-26 20:52:28,697 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\lalit\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-03-26 20:52:28,699 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\lalit\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\comtypes\gen'
+2026-03-26 20:52:29,135 - jarvis_ai - INFO - TTS engine initialized
+2026-03-26 20:52:29,135 - jarvis_ai - INFO - Speech recognition initialized
+2026-03-26 20:52:49,562 - jarvis_ai - INFO - User: jarvis
+2026-03-26 20:53:05,060 - jarvis_ai - INFO - User: jarvis
+2026-03-26 21:00:45,047 - jarvis_ai - INFO - User: munh ke bacche ko
+2026-03-26 21:01:11,048 - jarvis_ai - INFO - User: papa naam
+2026-03-26 21:01:59,914 - jarvis_ai - INFO - User: very long
+2026-03-26 21:03:55,758 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\lalit\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-03-26 21:03:55,759 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\lalit\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\comtypes\gen'
+2026-03-26 21:03:56,035 - jarvis_ai - INFO - TTS engine initialized
+2026-03-26 21:03:56,035 - jarvis_ai - INFO - Speech recognition initialized
+2026-03-26 21:05:08,032 - jarvis_ai - INFO - User: jar
+2026-03-26 21:26:41,633 - jarvis_ai - INFO - User: phone vikas
+2026-03-26 21:35:38,152 - jarvis_ai - INFO - User: ek number
+2026-03-26 21:37:30,874 - jarvis_ai - INFO - User: mera message chhod de
+2026-03-26 21:37:42,679 - jarvis_ai - INFO - User: pashu mela
+2026-03-26 21:39:25,695 - jarvis_ai - INFO - User: multipath
+2026-03-26 21:40:06,212 - jarvis_ai - INFO - User: ekadam superhit
+2026-03-26 21:40:47,474 - jarvis_ai - INFO - User: ramnavami
+2026-03-26 21:58:01,467 - jarvis_ai - INFO - User: hello
+2026-03-26 21:59:56,026 - jarvis_ai - INFO - User: channo devi
+2026-03-26 22:00:04,409 - jarvis_ai - INFO - User: kota
+2026-03-26 22:02:58,463 - jarvis_ai - INFO - User: prem
+2026-03-26 22:05:41,500 - jarvis_ai - INFO - User: which year was the working of
+2026-03-26 22:05:45,700 - jarvis_ai - INFO - User: m
+2026-03-26 22:09:03,776 - jarvis_ai - INFO - User: mp
+2026-03-26 22:09:26,267 - jarvis_ai - INFO - User: gas ki copy
+2026-03-26 22:09:29,500 - jarvis_ai - INFO - User: gas ki bhi lag
+2026-03-26 22:09:32,332 - jarvis_ai - INFO - User: voter id lag
+2026-03-26 22:10:16,170 - jarvis_ai - INFO - User: krishna bhajan
+2026-03-26 22:10:28,406 - jarvis_ai - INFO - User: the impression meaning
+2026-03-26 22:10:42,576 - jarvis_ai - INFO - User: pan card
+2026-03-26 22:10:47,645 - jarvis_ai - INFO - User: han vote kaun gir gaya karte hain
+2026-03-26 22:13:17,171 - jarvis_ai - INFO - User: do
+2026-03-26 22:20:07,063 - jarvis_ai - INFO - User: murugan dev
+2026-03-26 22:21:30,677 - jarvis_ai - INFO - User: gadi
+2026-03-26 22:21:35,912 - jarvis_ai - INFO - User: vyavsay
+2026-03-26 22:21:41,501 - jarvis_ai - INFO - User: ration card
+2026-03-26 22:22:12,465 - jarvis_ai - INFO - User: sharm card
+2026-03-26 22:26:48,733 - jarvis_ai - INFO - User: 7:00
+2026-03-26 22:27:08,262 - jarvis_ai - INFO - User: ek bar mein karva rahe ho
+2026-03-26 22:27:27,509 - jarvis_ai - INFO - User: jaan film
+2026-03-26 22:27:36,595 - jarvis_ai - INFO - User: roll
+2026-03-26 22:32:02,834 - jarvis_ai - INFO - User: thakur thakur
+2026-03-27 12:46:36,944 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\lalit\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-03-27 12:46:36,946 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\lalit\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\comtypes\gen'
+2026-03-27 12:46:37,634 - jarvis_ai - INFO - TTS engine initialized
+2026-03-27 12:46:37,635 - jarvis_ai - INFO - Speech recognition initialized
+2026-03-27 12:46:54,483 - jarvis_ai - INFO - User: jarvis
+2026-03-27 12:48:54,480 - jarvis_ai - INFO - User: jarvis
+2026-03-27 12:49:30,887 - jarvis_ai - INFO - User: hd
+2026-03-27 12:50:53,501 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\lalit\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-03-27 12:50:53,502 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\lalit\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\comtypes\gen'
+2026-03-27 12:50:53,790 - jarvis_ai - INFO - TTS engine initialized
+2026-03-27 12:50:53,790 - jarvis_ai - INFO - Speech recognition initialized
+2026-03-27 12:51:06,675 - jarvis_ai - INFO - Wake word detected: jarvis
+2026-03-27 13:03:03,596 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\lalit\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-03-27 13:03:03,598 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\lalit\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\comtypes\gen'
+2026-03-27 13:03:04,117 - jarvis_ai - INFO - TTS engine initialized
+2026-03-27 13:03:04,118 - jarvis_ai - INFO - Speech recognition initialized
+2026-03-27 13:04:00,723 - jarvis_ai - INFO - Wake word detected: jarvis
+2026-03-27 13:05:11,563 - jarvis_ai - INFO - Wake word detected: hey jarvis open notepad
+2026-03-27 13:05:11,564 - jarvis_ai - INFO - Processing command: hey  open notepad
+2026-03-27 13:05:13,199 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-27 14:45:48,025 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-27 14:54:57,576 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-27 15:09:49,656 - comtypes.client._code_cache - INFO - Could not import comtypes.gen, trying to create it.
+2026-03-27 15:09:49,658 - comtypes.client._code_cache - INFO - Created comtypes.gen directory: 'C:\Users\lalit\OneDrive\Attachments\Desktop\jarvis\.venv\Lib\site-packages\comtypes\gen'
+2026-03-27 15:09:49,658 - comtypes.client._code_cache - INFO - Writing __init__.py file: 'C:\Users\lalit\OneDrive\Attachments\Desktop\jarvis\.venv\Lib\site-packages\comtypes\gen\__init__.py'
+2026-03-27 15:09:49,673 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\lalit\OneDrive\Attachments\Desktop\jarvis\.venv\Lib\site-packages\comtypes\gen'
+2026-03-27 15:09:49,718 - comtypes.client._generate - INFO - Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+2026-03-27 15:09:49,727 - comtypes.client._generate - INFO - # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2026-03-27 15:09:49,884 - comtypes.client._generate - INFO - # Generating comtypes.gen.SpeechLib
+2026-03-27 15:09:49,902 - comtypes.client._generate - INFO - Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2026-03-27 15:09:49,905 - comtypes.client._generate - INFO - # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2026-03-27 15:09:49,924 - comtypes.client._generate - INFO - # Generating comtypes.gen.stdole
+2026-03-27 15:17:18,821 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\lalit\\OneDrive\\Attachments\\Desktop\\jarvis\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-03-27 15:17:18,822 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\lalit\OneDrive\Attachments\Desktop\jarvis\.venv\Lib\site-packages\comtypes\gen'
+2026-03-27 15:17:46,567 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-03-27 15:17:46,575 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-03-27 15:17:47,926 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-03-27 15:18:43,911 - jarvis_ai - ERROR - Speech error: cannot schedule new futures after interpreter shutdown
+2026-03-27 16:37:18,552 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\lalit\\OneDrive\\Attachments\\Desktop\\jarvis\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-03-27 16:37:18,553 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\lalit\OneDrive\Attachments\Desktop\jarvis\.venv\Lib\site-packages\comtypes\gen'
+2026-03-27 17:22:34,485 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\lalit\\OneDrive\\Attachments\\Desktop\\jarvis\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-03-27 17:22:34,486 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\lalit\OneDrive\Attachments\Desktop\jarvis\.venv\Lib\site-packages\comtypes\gen'
+2026-04-11 22:28:16,068 - jarvis_ai - INFO - Speech recognition initialized successfully.
+2026-04-11 22:28:17,451 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:18,454 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:19,455 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:20,457 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:21,457 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:22,459 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:23,460 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:24,461 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:25,461 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:26,462 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:27,464 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:28,464 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:29,466 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:30,467 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:31,468 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:32,469 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:33,470 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:34,471 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:35,472 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:36,472 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:37,473 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:38,474 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:39,476 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:40,476 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:41,477 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:42,479 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:43,480 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:44,481 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:45,482 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:46,482 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:47,483 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:48,485 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:49,485 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:50,486 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:51,488 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:52,489 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:53,489 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:54,490 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:55,491 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:56,493 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:57,494 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:58,494 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:28:59,495 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:00,497 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:01,498 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:02,498 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:03,499 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:04,500 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:05,501 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:06,502 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:07,503 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:08,504 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:09,505 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:10,507 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:11,508 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:12,509 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:13,510 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:14,510 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:15,511 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:16,512 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:17,516 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:18,516 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:19,517 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:20,518 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:21,520 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:22,520 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:23,521 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:24,523 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:25,524 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:26,525 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:27,526 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:28,527 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:29,528 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:30,529 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:31,530 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:32,531 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:33,539 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:34,599 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:35,601 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:36,602 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:37,603 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:38,605 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:39,606 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:40,608 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:41,609 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:42,610 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:43,611 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:44,612 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:45,616 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:46,617 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:47,628 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:48,666 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:49,667 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:50,668 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:51,669 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:52,670 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:53,726 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-11 22:29:54,729 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:42:45,456 - jarvis_ai - INFO - Speech recognition initialized successfully.
+2026-04-12 11:42:47,106 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:42:48,107 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:42:49,108 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:42:50,108 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:42:51,110 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:42:52,112 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:42:53,113 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:42:54,114 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:42:55,115 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:42:56,117 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:42:57,118 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:42:58,119 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:42:59,120 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:00,121 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:01,123 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:02,124 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:03,126 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:04,126 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:05,127 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:06,128 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:07,129 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:08,130 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:09,131 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:10,132 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:11,133 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:12,135 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:13,137 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:14,140 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:15,141 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:16,143 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:17,144 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:18,145 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:19,146 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:20,147 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:21,148 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:22,149 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:23,149 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:24,151 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:25,152 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:26,153 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:27,154 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:28,155 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:29,156 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:30,158 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:31,158 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:32,159 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:33,160 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:34,161 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:35,162 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:36,163 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:37,165 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:38,166 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:39,167 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:40,169 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:41,169 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:42,171 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:42,619 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:43,172 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:44,173 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:45,175 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:45,586 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:46,098 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:46,176 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:47,177 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:48,178 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:49,179 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:50,180 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:51,181 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:52,182 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:53,183 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:54,185 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:55,186 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:56,188 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:57,189 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:58,190 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:43:59,191 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:00,192 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:01,193 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:02,194 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:03,195 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:04,196 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:05,197 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:06,198 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:07,199 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:08,200 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:09,200 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:10,201 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:11,202 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:12,203 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:13,204 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:14,208 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:15,209 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:16,211 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:17,211 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:18,213 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:19,214 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:20,215 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:21,216 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:22,217 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:23,218 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:24,231 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:25,269 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:26,270 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:27,272 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:28,273 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:29,274 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:30,276 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:31,278 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:32,279 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:33,281 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:34,283 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:35,284 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:36,287 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:37,298 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:38,299 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:39,300 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:40,301 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:41,302 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:42,303 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:43,304 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:44,305 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:45,308 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:46,309 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:47,310 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:48,310 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:49,311 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:50,322 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:51,326 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:52,329 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:53,330 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:54,331 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:55,332 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:56,333 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:57,334 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:58,335 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:44:59,336 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:00,337 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:01,338 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:02,339 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:03,341 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:04,341 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:05,342 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:06,344 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:07,345 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:08,346 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:09,347 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:10,349 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:11,350 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:12,351 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:13,354 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:14,355 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:15,356 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:16,357 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:17,358 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:18,359 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:19,362 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:20,363 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:21,365 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:22,366 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:23,366 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:24,367 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:25,369 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:26,370 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:27,372 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:28,373 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:29,374 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:30,376 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:31,378 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:32,379 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:33,380 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:34,381 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:35,382 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:36,383 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:37,392 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:38,410 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:39,419 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:40,420 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:41,421 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:42,422 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:43,423 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:44,424 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:45,425 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:46,426 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:47,429 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:48,430 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:49,432 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:50,433 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:51,434 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:52,436 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:53,437 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:54,438 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:55,449 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:56,466 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:57,467 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:58,501 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:45:59,505 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:00,506 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:01,507 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:02,508 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:03,510 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:04,511 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:05,512 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:06,513 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:07,516 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:08,530 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:09,531 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:10,533 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:11,538 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:12,540 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:13,541 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:14,542 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:15,543 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:16,544 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:17,545 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:18,546 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:19,547 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:20,548 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:21,549 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:22,550 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:23,551 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:24,551 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:25,552 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:26,553 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:27,556 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:28,556 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:29,557 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:30,558 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:31,559 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:32,560 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:33,561 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:34,562 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:35,563 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:36,564 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:37,565 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:38,566 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:39,567 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:40,568 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:41,569 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:46:42,570 - jarvis_ai - ERROR - PyAudio not found. Voice input will not work.
+2026-04-12 11:49:25,087 - jarvis_ai - INFO - Speech recognition initialized successfully.
+2026-04-12 11:50:03,137 - comtypes.client._code_cache - INFO - Could not import comtypes.gen, trying to create it.
+2026-04-12 11:50:03,138 - comtypes.client._code_cache - INFO - Created comtypes.gen directory: 'C:\Users\lalit\OneDrive\Attachments\Desktop\jarvis\.venv\Lib\site-packages\comtypes\gen'
+2026-04-12 11:50:03,139 - comtypes.client._code_cache - INFO - Writing __init__.py file: 'C:\Users\lalit\OneDrive\Attachments\Desktop\jarvis\.venv\Lib\site-packages\comtypes\gen\__init__.py'
+2026-04-12 11:50:03,157 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\lalit\OneDrive\Attachments\Desktop\jarvis\.venv\Lib\site-packages\comtypes\gen'
+2026-04-12 11:50:03,190 - comtypes.client._generate - INFO - Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+2026-04-12 11:50:03,209 - comtypes.client._generate - INFO - # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2026-04-12 11:50:03,436 - comtypes.client._generate - INFO - # Generating comtypes.gen.SpeechLib
+2026-04-12 11:50:03,455 - comtypes.client._generate - INFO - Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2026-04-12 11:50:03,457 - comtypes.client._generate - INFO - # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2026-04-12 11:50:03,474 - comtypes.client._generate - INFO - # Generating comtypes.gen.stdole
+2026-04-12 12:04:49,267 - jarvis_ai - INFO - Speech recognition initialized successfully.
+2026-04-12 12:04:50,298 - jarvis_ai - INFO - Continuous Listening Mode activated, Sir.
+2026-04-12 12:46:41,632 - jarvis_ai - INFO - Speech recognition initialized successfully.
+2026-04-12 12:46:42,566 - jarvis_ai - INFO - Continuous Listening Mode activated, Sir.
+2026-04-12 12:46:56,989 - jarvis_ai - ERROR - Speech error: cannot schedule new futures after interpreter shutdown

@@ -1,0 +1,12 @@
+{
+    "voice_name": "hi-IN-MadhurNeural",
+    "hotword": "jarvis",
+    "admin_password": "jarvis",
+    "email_user": "your_email@gmail.com",
+    "email_password": "your_app_password",
+    "api_keys": {
+        "groq": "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",
+        "newsapi": "",
+        "openweathermap": ""
+    }
+}
